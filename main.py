@@ -1,0 +1,20 @@
+son1=46
+son2=2
+print(son1+son2)
+print(son1-son2)
+print(son1*son2)
+print(son1/son2)
+ism="ibrohim"
+familya="Sagdillaev"
+yosh=12
+print(f"Mani ismim {ism} familyam {familya} yoshim esa {yosh}")
+son1=68
+son2=8
+print(son1//son2)
+print(son1/7)
+P=3.14
+R=20
+print(P*R**2)
+print(2*P*R)
+print(5**2)
+print(5**3)
